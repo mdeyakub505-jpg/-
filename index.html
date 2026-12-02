@@ -1,0 +1,42 @@
+<!doctype html>
+<html lang="bn">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>আমার শপ | ফ্যাশন ও পোশাক — Online Fashion Shop</title>
+<meta name="description" content="সেরা মানের পোশাক ও ফ্যাশন আইটেম অনলাইনে অর্ডার করুন। সারা বাংলাদেশে ক্যাশ অন ডেলিভারি। Buy fashion online with cash on delivery.">
+<meta property="og:title" content="আমার শপ — অনলাইন ফ্যাশন শপ">
+<meta property="og:description" content="পোশাক ও ফ্যাশন, ক্যাশ অন ডেলিভারি">
+<meta property="og:type" content="website">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="top"><div class="wrap bar">
+  <a class="logo" id="logo" href="./"></a>
+  <input id="search" type="search" autocomplete="off">
+  <button class="btn" id="langBtn"></button>
+  <button class="btn pri" id="cartBtn">🛒 <span id="cartCount">0</span></button>
+</div></header>
+
+<section class="hero">
+  <h1 data-i18n="heroTitle"></h1>
+  <p data-i18n="heroSub"></p>
+</section>
+
+<main class="wrap">
+  <div id="cats" class="cats"></div>
+  <div id="grid" class="grid"></div>
+</main>
+
+<footer>
+  <div id="foot"></div>
+  <div style="margin-top:6px"><a id="wa" target="_blank" rel="noopener"></a></div>
+</footer>
+
+<div id="modal" class="modal hidden"><div class="sheet" id="sheet"></div></div>
+
+<script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
+<script src="config.js"></script>
+<script src="app.js"></script>
+</body>
+</html>
